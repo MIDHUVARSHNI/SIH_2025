@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SQLite database
+backend/users.db
+
+# VS Code
+.vscode/
+
+# Build output
+frontend/build/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+
+# Misc
+*.swp
+*.swo
+
+# Coverage
+coverage/
+
+# MongoDB
+*.lock
+
+# Ignore package-lock in backend if needed
+backend/package-lock.json
